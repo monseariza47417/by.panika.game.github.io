@@ -1,0 +1,51 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family:'Arial', sans-serif; background:#121212; color:#eee; overflow-x:hidden; }
+
+canvas#fondo { position:fixed; top:0; left:0; width:100%; height:100%; z-index:-1; }
+
+header { display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; background:rgba(31,31,31,0.9); position:sticky; top:0; z-index:10; }
+header nav a { margin-left:1rem; color:#fff; text-decoration:none; transition:0.3s; }
+header nav a:hover { color:#e63946; }
+header .logo { height:65px; }
+
+main { padding:2rem; }
+
+.oculto { display:none; }
+.activo { display:block; }
+
+.contenido-inicio { text-align:center; padding:5rem 1rem; }
+.contenido-inicio h1 { font-size:2.5rem; color:#e63946; margin-bottom:1rem; }
+.contenido-inicio p { font-size:1.2rem; margin-bottom:1rem; }
+.contenido-inicio .oferta { font-size:1.5rem; color:#f4d35e; animation: parpadeo 1s infinite alternate; }
+
+.contenido-inicio button {
+  background:#f4d35e;
+  color:#121212;
+  border:none;
+  padding:0.7rem 1.5rem;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+  transition: 0.3s;
+}
+.contenido-inicio button:hover { background:#e09f3e; }
+
+@keyframes parpadeo { from { opacity:1; } to { opacity:0.6; } }
+
+.catalogo { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:1.5rem; margin-top:2rem; }
+.juego { background:#1f1f1f; padding:1rem; border-radius:10px; text-align:center; box-shadow:0 4px 8px rgba(0,0,0,0.5); transition: transform 0.2s; }
+.juego:hover { transform:scale(1.05); }
+.juego img { width:100%; border-radius:5px; }
+.juego h3 { margin:0.5rem 0; color:#e63946; }
+.juego p { margin:0.5rem 0; }
+button { background:#e63946; color:#fff; border:none; padding:0.5rem 1rem; cursor:pointer; border-radius:5px; }
+button:hover { background:#d62828; }
+
+.modal { display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.85); justify-content:center; align-items:center; }
+.modal-contenido { background:#1f1f1f; padding:2rem; border-radius:10px; max-width:500px; width:90%; text-align:center; position:relative; }
+.modal img { width:100%; margin-bottom:1rem; }
+.cerrar { position:absolute; top:10px; right:15px; font-size:1.5rem; cursor:pointer; color:#e63946; }
+.modal a { display:inline-block; margin-top:1rem; background:#e63946; color:#fff; text-decoration:none; padding:0.5rem 1rem; border-radius:5px; }
+.modal a:hover { background:#d62828; }
+
+footer { text-align:center; padding:1rem; background:#1f1f1f; color:#aaa; font-size:0.9rem; margin-top:2rem; }

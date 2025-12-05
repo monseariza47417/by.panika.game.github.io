@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catálogo de Juegos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Fondo de partículas -->
+<canvas id="fondo"></canvas>
+
+<header>
+  <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/bypanika-czHs7.png" alt="Logo" class="logo">
+  <nav>
+    <a href="#" id="link-inicio">Inicio</a>
+    <a href="#" id="link-juegos">Juegos</a>
+    <a href="#" id="link-contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+  <!-- Inicio -->
+  <section id="inicio" class="activo">
+    <div class="contenido-inicio">
+      <h1>¡Bienvenidos By.Panika, nuestro estudio de juegos de mesa!</h1>
+      <p>Nos dedicamos a crear <strong>casos policiales interactivos</strong> llenos de misterio, suspenso y diversión.
+      No te pierdas de nuestras increibles historias.</p>
+      <p class="oferta">OFERTA: <strong>Juego promocional disponible</strong></p>
+      <button onclick="document.getElementById('link-juegos').click()">Ver juego gratis</button>
+    </div>
+  </section>
+
+  <!-- Juegos -->
+  <section id="juegos" class="oculto">
+    <h2>Nuestros Juegos</h2>
+    <div class="catalogo">
+      <!-- Gratis -->
+      <div class="juego" data-nombre="Clara Belmont" data-descripcion="Nuestro juego policial, imprimible y gratuito." data-especificaciones="1-6 jugadores, 1hora de diverción, Edad: 10+" data-gratis="true">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_j9eqcwj9eqcwj9eq-Qu9Ic.png" alt="Juego de Investigación">
+        <h3>Clara Belmont</h3>
+        <p>Gratis - imprimible</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+
+      <!-- Juegos de compra -->
+      <div class="juego" data-nombre="Misterio Oscuro" data-descripcion="Juego de mesa para 2-6 jugadores, compra digital." data-especificaciones="2-6 jugadores, 60 min, Edad: 14+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_a076d0a076d0a076-K6Wl1.png" alt="Misterio Tinto">
+        <h3>Misterio Tinto</h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+      <div class="juego" data-nombre="Caso X" data-descripcion="Juego de detectives, ideal para jugar en grupo." data-especificaciones="1-4 jugadores, 45 min, Edad: 12+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_7510or7510or7510-iKODe.png" alt="Caso X">
+        <h3>Caso X</h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+      <div class="juego" data-nombre="El Mensaje Oculto" data-descripcion="Resuelve enigmas y misterios antes que el tiempo acabe." data-especificaciones="2-5 jugadores, 50 min, Edad: 14+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_kyzvjikyzvjikyzv-iyFIC.png" alt="El Mensaje Oculto">
+        <h3>El Mensaje Oculto
+ </h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+      <div class="juego" data-nombre="Confidencias Perdidas" data-descripcion="Juego de rol e investigación en la ciudad." data-especificaciones="2-6 jugadores, 60 min, Edad: 12+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_1htdnc1htdnc1htd-DiqGY.png" alt="Confidencias Perdidas">
+        <h3>Confidencias Perdidas</h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+      <div class="juego" data-nombre="Caso Misterioso" data-descripcion="Investiga pistas y resuelve el misterio." data-especificaciones="1-4 jugadores, 40 min, Edad: 12+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_ws1lcaws1lcaws1l-5zVDa.png" alt="Caso Misterioso">
+        <h3>Caso Misterioso</h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+      <div class="juego" data-nombre="Operación Secreta" data-descripcion="Juego táctico de investigación y espionaje." data-especificaciones="2-5 jugadores, 55 min, Edad: 14+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_2g6fim2g6fim2g6f--gPtF.png" alt="Operación Secreta">
+        <h3>Operación Secreta</h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+      <div class="juego" data-nombre="La Noche del Crimen" data-descripcion="Descubre al culpable antes de que escape." data-especificaciones="2-6 jugadores, 60 min, Edad: 14+" data-gratis="false">
+        <img src="https://cdn.cmsfly.com/692fb62626d9d400128b26f2/images/Gemini_Generated_Image_lele2flele2flele-mg8t8.png" alt="La Noche del Crimen">
+        <h3>La Noche del Crimen</h3>
+        <p>Comprar</p>
+        <button class="ver-detalle">Ver Detalle</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto" class="oculto">
+    <h2>Contacto</h2>
+    <p>Síguenos en Instagram: <a href="https://instagram.com/by.panika" target="_blank">@by.panika</a></p>
+  </section>
+</main>
+
+<!-- Modal de detalle -->
+<div id="modal" class="modal">
+  <div class="modal-contenido">
+    <span class="cerrar">&times;</span>
+    <h3 id="modal-nombre"></h3>
+    <img id="modal-imagen" src="" alt="">
+    <p id="modal-descripcion"></p>
+    <p id="modal-especificaciones"></p>
+    <a id="modal-boton" href="#" target="_blank">Comprar / Descargar</a>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>&copy; 2025 TuEstudioJuegos. Todos los derechos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+<script src="particulas.js"></script>
+</body>
+</html>
